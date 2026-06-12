@@ -1,0 +1,4 @@
+interface:
+  display_name: "Person Poster Prompt"
+  short_description: "Draft structured prompts for person poster generation"
+  default_prompt: "Use $generate-person-poster-prompt to turn this complex person-poster image generation request into a structured prompt."
